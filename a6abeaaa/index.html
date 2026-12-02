@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c1614">
+  <title>Selector Atlas — Khám phá vùng đất CSS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></symbol>
+    <symbol id="icon-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24"><path d="M12 5c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Z"/><path d="M12 5v15"/></symbol>
+    <symbol id="icon-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Z"/><path d="M8 6H4v2a4 4 0 0 0 4 4M16 6h4v2a4 4 0 0 1-4 4M12 13v5M8 21h8M9 18h6v3"/></symbol>
+    <symbol id="icon-journal" viewBox="0 0 24 24"><path d="M5 3h13a2 2 0 0 1 2 2v16H7a3 3 0 0 1-3-3V5a2 2 0 0 1 2-2Z"/><path d="M4 17h16M9 7h6M9 11h5"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="icon-flame" viewBox="0 0 24 24"><path d="M12 3c1 5-4 5-2 10 1-2 3-3 4-5 4 3 6 7 4 11a7 7 0 0 1-12-1c-2-5 2-8 6-15Z"/><path d="M12 14c-2 2-2 5 0 6 3-1 3-4 0-6Z"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6-5.4-2.8-5.4 2.8 1-6-4.4-4.3 6.1-.9L12 3Z"/></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M5 12h14M14 7l5 5-5 5"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="icon-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8.5 14.5a6 6 0 1 1 7 0c-1 .7-1.5 1.5-1.5 2.5h-4c0-1-.5-1.8-1.5-2.5Z"/><path d="M12 2V1M3 11H1M23 11h-2M4 4l2 2M20 4l-2 2"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24"><path d="m12 3 1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7L12 3ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15ZM5 2l.8 2.2L8 5l-2.2.8L5 8l-.8-2.2L2 5l2.2-.8L5 2Z"/></symbol>
+    <symbol id="icon-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24"><path d="M20 4C9 3 3 8 4 15c1 6 10 7 14 1 2-3 2-8 2-12Z"/><path d="M4 21 15 10M9 16v-5M13 16h4"/></symbol>
+    <symbol id="icon-mountain" viewBox="0 0 24 24"><path d="m2 20 7-13 4 7 3-5 6 11H2Z"/><path d="m7 11 2 2 2-2"/></symbol>
+    <symbol id="icon-gem" viewBox="0 0 24 24"><path d="m3 9 4-5h10l4 5-9 12L3 9Z"/><path d="M3 9h18M8 4l4 17 4-17"/></symbol>
+    <symbol id="icon-flag" viewBox="0 0 24 24"><path d="M5 22V3M5 4c5-4 9 4 14 0v10c-5 4-9-4-14 0"/></symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="icon-xp" viewBox="0 0 24 24"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1 3-6Z"/></symbol>
+    <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></symbol>
+    <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Selector Atlas - Trang chủ">
+      <span class="brand-mark"><svg class="icon"><use href="#icon-compass"/></svg></span>
+      <span class="brand-copy"><strong>SELECTOR<span>ATLAS</span></strong><small>Khám phá vùng đất CSS</small></span>
+    </a>
+    <div class="topbar-center">
+      <button class="docs-search" id="open-docs-search">
+        <svg class="icon"><use href="#icon-search"/></svg>
+        <span>Tra cứu selector...</span>
+        <kbd>/</kbd>
+      </button>
+    </div>
+    <div class="topbar-actions">
+      <div class="streak-chip" title="Số ngày học liên tiếp"><svg class="icon"><use href="#icon-flame"/></svg><strong id="streak-value">0</strong><span>ngày</span></div>
+      <button class="profile-button" id="open-profile" aria-label="Cá nhân hóa hồ sơ">
+        <span class="avatar" id="top-avatar"><svg class="icon"><use href="#icon-compass"/></svg></span>
+        <span class="profile-copy"><strong id="top-player-name">Nhà thám hiểm</strong><small id="player-level">Cấp độ 1</small></span>
+        <svg class="icon chevron"><use href="#icon-chevron"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <nav class="rail" aria-label="Điều hướng chính">
+      <div class="rail-main">
+        <button class="rail-button active" data-action="map" aria-label="Bản đồ" title="Bản đồ"><svg class="icon"><use href="#icon-map"/></svg><span>Bản đồ</span></button>
+        <button class="rail-button" data-action="docs" aria-label="Thư viện" title="Thư viện"><svg class="icon"><use href="#icon-book"/></svg><span>Thư viện</span></button>
+        <button class="rail-button" data-action="journal" aria-label="Nhật ký" title="Nhật ký"><svg class="icon"><use href="#icon-journal"/></svg><span>Nhật ký</span></button>
+        <button class="rail-button" data-action="achievements" aria-label="Thành tích" title="Thành tích"><svg class="icon"><use href="#icon-trophy"/></svg><span>Thành tích</span></button>
+      </div>
+      <div class="rail-bottom">
+        <button class="rail-button" data-action="profile" aria-label="Cài đặt" title="Cài đặt"><svg class="icon"><use href="#icon-user"/></svg><span>Hồ sơ</span></button>
+        <div class="rail-compass"><svg class="icon"><use href="#icon-compass"/></svg></div>
+      </div>
+    </nav>
+
+    <main class="workspace">
+      <section class="welcome-row">
+        <div class="welcome-copy">
+          <div class="eyebrow"><span class="status-dot"></span> HÀNH TRÌNH CỦA BẠN</div>
+          <h1>Chào <span id="welcome-name">Nhà thám hiểm</span>,<br><span>hôm nay ta đi đâu?</span></h1>
+          <p>Mỗi selector là một lối mòn. Chọn đúng để mở khóa những vùng đất mới.</p>
+        </div>
+        <div class="welcome-stats">
+          <div class="daily-card">
+            <div class="goal-ring" id="goal-ring"><div><strong id="daily-count">0</strong><span id="daily-target">/ 4</span></div></div>
+            <div><span class="stat-label">MỤC TIÊU HÔM NAY</span><strong id="daily-message">Sẵn sàng khởi hành</strong><small id="daily-caption">Hoàn thành 4 thử thách</small></div>
+          </div>
+          <div class="xp-card">
+            <span class="xp-icon"><svg class="icon"><use href="#icon-xp"/></svg></span>
+            <div><span class="stat-label">KINH NGHIỆM</span><strong><span id="xp-value">0</span> XP</strong><div class="xp-track"><span id="xp-progress"></span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="content-grid" id="content-grid">
+        <section class="map-card" aria-labelledby="map-title">
+          <div class="section-header">
+            <div class="map-heading"><div class="section-kicker">BẢN ĐỒ HÀNH TRÌNH</div><h2 id="map-title">Lục địa Selector</h2></div>
+            <div class="map-header-actions"><span class="atlas-badge"><svg class="icon"><use href="#icon-flag"/></svg>6 vùng đất · 24 thử thách</span><button class="text-button" id="how-to-play"><svg class="icon"><use href="#icon-info"/></svg>Cách chơi</button><button class="map-toggle" id="toggle-map" type="button" aria-expanded="true" aria-controls="map-stage"><svg class="icon"><use href="#icon-chevron"/></svg><span>Thu gọn</span></button></div>
+          </div>
+          <div class="map-collapsed-summary" aria-hidden="true"><span class="map-summary-orbit"><svg class="icon"><use href="#icon-map"/></svg></span><span class="map-summary-label">BẢN ĐỒ</span><strong id="map-summary-count">0 / 24</strong><small id="map-summary-percent">0%</small></div>
+
+          <div class="map-stage" id="map-stage">
+            <svg class="map-art" viewBox="0 0 900 590" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="ocean-gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123733"/><stop offset=".48" stop-color="#0a2830"/><stop offset="1" stop-color="#071d27"/></linearGradient>
+                <radialGradient id="ocean-light"><stop offset="0" stop-color="#59a78a" stop-opacity=".34"/><stop offset=".55" stop-color="#2f756b" stop-opacity=".14"/><stop offset="1" stop-color="#2f756b" stop-opacity="0"/></radialGradient>
+                <radialGradient id="ocean-deep"><stop offset="0" stop-color="#020a12" stop-opacity=".68"/><stop offset="1" stop-color="#020a12" stop-opacity="0"/></radialGradient>
+                <linearGradient id="light-ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9bd9bd" stop-opacity=".18"/><stop offset="1" stop-color="#9bd9bd" stop-opacity="0"/></linearGradient>
+                <radialGradient id="plankton-glow"><stop offset="0" stop-color="#d7f5d8" stop-opacity=".9"/><stop offset="1" stop-color="#8fd3b1" stop-opacity="0"/></radialGradient>
+                <linearGradient id="mini-sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8c794"/><stop offset="1" stop-color="#8c9d75"/></linearGradient>
+                <linearGradient id="mini-grass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#729b72"/><stop offset="1" stop-color="#3e6d58"/></linearGradient>
+                <pattern id="map-grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#628f7e" stroke-width=".65" opacity=".16"/></pattern>
+                <pattern id="wave-pattern" width="92" height="48" patternUnits="userSpaceOnUse"><path d="M4 25q10-8 20 0t20 0M56 25q10-8 20 0t20 0" fill="none" stroke="#5b8b7b" stroke-width="1" stroke-linecap="round" opacity=".26"/></pattern>
+                <filter id="route-shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feFlood flood-color="#e8bd72" flood-opacity=".48" result="color"/><feComposite in="color" in2="blur" operator="in" result="glow"/><feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                <filter id="mini-shadow" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#020b10" flood-opacity=".5"/></filter>
+                <filter id="lantern-glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                <filter id="paper-grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer></filter>
+                <g id="mini-palm-islet">
+                  <ellipse cx="0" cy="15" rx="38" ry="10" fill="#020d13" opacity=".42"/>
+                  <path d="M-34 4Q0-11 34 4Q22 20 0 20Q-20 20-34 4Z" fill="url(#mini-sand)"/>
+                  <path d="M-27 3Q0-7 27 3Q14 12 0 12Q-13 12-27 3Z" fill="url(#mini-grass)"/>
+                  <path d="M5 4Q8-9 13-23" fill="none" stroke="#9b7d55" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M13-22Q2-29-5-23M13-22Q4-17-3-16M13-22Q22-29 31-23M13-22Q24-17 31-12M13-22Q14-33 20-35" fill="none" stroke="#73a275" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M-23 7q5-7 10 0M20 8q4-6 8 0" fill="none" stroke="#d8e4c7" stroke-width="1.2" opacity=".65"/>
+                </g>
+                <g id="mini-ruin-islet">
+                  <ellipse cx="0" cy="14" rx="36" ry="10" fill="#020d13" opacity=".42"/>
+                  <path d="M-33 4Q0-10 33 4Q20 18 0 18Q-18 18-33 4Z" fill="url(#mini-sand)"/>
+                  <path d="M-25 3Q0-5 25 3Q12 10 0 10Q-12 10-25 3Z" fill="url(#mini-grass)"/>
+                  <path d="M-13 3v-22h13v22M-13-14h13M-7-19v6" fill="#698477" stroke="#395d50" stroke-width="1"/>
+                  <path d="M7 3v-13h9v13M7-8h9" fill="#7c8f7c" stroke="#456455" stroke-width="1"/>
+                  <path d="M-21 5q5-6 10 0M13 6q4-5 8 0" fill="none" stroke="#d8e4c7" stroke-width="1.1" opacity=".6"/>
+                </g>
+              </defs>
+              <rect width="900" height="590" fill="url(#ocean-gradient)"/>
+              <ellipse cx="330" cy="170" rx="410" ry="285" fill="url(#ocean-light)"/>
+              <ellipse cx="790" cy="520" rx="340" ry="250" fill="url(#ocean-deep)"/>
+              <g class="map-light-rays" fill="url(#light-ray)">
+                <path d="M70-20H235L510 610H345Z"/>
+                <path d="M405-20H475L690 610H600Z"/>
+                <path d="M690-20H760L900 610H830Z" opacity=".45"/>
+              </g>
+              <rect width="900" height="590" fill="url(#wave-pattern)" opacity=".5"/>
+              <rect width="900" height="590" fill="url(#map-grid)"/>
+              <g fill="none" stroke="#6f9a89" stroke-width="1" opacity=".25">
+                <path d="M-30 130C120 30 220 210 390 100S680 20 940 150"/>
+                <path d="M-20 165C120 70 230 240 400 130S690 55 930 185"/>
+                <path d="M-10 205C130 110 245 275 410 165S700 90 930 220"/>
+                <path d="M-30 445C100 330 245 535 410 430S690 340 940 470"/>
+                <path d="M-30 480C100 365 245 570 410 465S690 375 940 505"/>
+                <path d="M120 610c80-130 190-50 260-140s170-100 250-160 170-70 280-50"/>
+                <path d="M165 278c35-42 92-55 137-24s26 78-18 96-101 7-119-72Z"/>
+                <path d="M188 280c27-28 64-35 90-13s12 47-17 57-68 2-73-44Z" opacity=".55"/>
+                <path d="M610 355c48-34 112-20 133 25s-19 91-72 94-100-34-88-75s47-31 75-18" opacity=".65"/>
+              </g>
+              <g class="depth-soundings" fill="#88ad99" opacity=".42" font-family="DM Mono, monospace" font-size="7" letter-spacing="1">
+                <text x="205" y="270">12</text><text x="222" y="288">18</text><text x="650" y="402">24</text><text x="677" y="424">36</text>
+              </g>
+              <g class="sea-cartography" fill="#8fb4a1" opacity=".48">
+                <text x="72" y="302" letter-spacing="3.4">BIỂN NGÔN NGỮ</text>
+                <text x="665" y="248" letter-spacing="3">BIỂN CẤU TRÚC</text>
+                <text x="385" y="548" letter-spacing="2.6">VÙNG ĐẤT CHƯA ĐẶT TÊN</text>
+                <text x="450" y="38" text-anchor="middle" letter-spacing="4.2">ATLAS CỦA NHỮNG LỐI MÒN</text>
+                <text x="450" y="53" text-anchor="middle" letter-spacing="2.2" opacity=".7">HẢI ĐỒ 06 · KỶ NGUYÊN SELECTOR</text>
+              </g>
+              <g transform="translate(95 82)"><g class="map-cloud"><ellipse cx="0" cy="0" rx="31" ry="10" fill="#a9cbbc" opacity=".62"/><ellipse cx="-12" cy="-6" rx="16" ry="11" fill="#a9cbbc" opacity=".72"/><ellipse cx="10" cy="-7" rx="20" ry="13" fill="#a9cbbc" opacity=".7"/></g></g>
+              <g transform="translate(680 68)"><g class="map-cloud cloud-slow"><ellipse cx="0" cy="0" rx="38" ry="11" fill="#a9cbbc" opacity=".55"/><ellipse cx="-16" cy="-7" rx="19" ry="12" fill="#a9cbbc" opacity=".68"/><ellipse cx="13" cy="-8" rx="22" ry="14" fill="#a9cbbc" opacity=".64"/></g></g>
+              <g transform="translate(820 365)"><g class="map-cloud cloud-slow"><ellipse cx="0" cy="0" rx="27" ry="8" fill="#a9cbbc" opacity=".45"/><ellipse cx="-8" cy="-5" rx="14" ry="9" fill="#a9cbbc" opacity=".55"/></g></g>
+              <g class="map-rose" transform="translate(805 118)" fill="none" stroke="#c3a56b" opacity=".5">
+                <circle r="46" stroke-width=".7"/><circle r="35" stroke-width=".6" stroke-dasharray="2 5"/>
+                <path d="M0-52 8-9 52 0 8 9 0 52-8 9-52 0-8-9Z" stroke-width="1"/>
+                <path d="M0-34 6-6 34 0 6 6 0 34-6 6-34 0-6-6Z" fill="#c3a56b" fill-opacity=".12" stroke-width=".8"/>
+                <path d="M0-34 6-6 0 0-6-6Z" fill="#d8b979" fill-opacity=".45" stroke="none"/>
+                <path d="M-37-37-19-19M37-37 19-19M37 37 19 19M-37 37l18-18" stroke-width=".8"/>
+                <text x="0" y="-58" text-anchor="middle" fill="#d8b979" stroke="none" font-family="DM Mono, monospace" font-size="8">N</text>
+              </g>
+              <path class="route-halo" d="M117 466C189 466 189 289 261 289C333 289 378 460 450 460C522 460 603 277 675 277C717 277 741 94 621 94C501 94 405 94 315 94" fill="none" stroke="#b7d8c6" stroke-width="9" stroke-linecap="round" opacity=".16"/>
+              <path id="route-progress" class="route-progress" pathLength="100" d="M117 466C189 466 189 289 261 289C333 289 378 460 450 460C522 460 603 277 675 277C717 277 741 94 621 94C501 94 405 94 315 94" fill="none" stroke="#d5a75d" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="0 100" filter="url(#route-shadow)"/>
+              <path class="route-line" d="M117 466C189 466 189 289 261 289C333 289 378 460 450 460C522 460 603 277 675 277C717 277 741 94 621 94C501 94 405 94 315 94" fill="none" stroke="#79a992" stroke-width="2" stroke-dasharray="4 10" stroke-linecap="round" opacity=".82"/>
+              <g class="map-ship" transform="translate(715 478)">
+                <ellipse cx="31" cy="43" rx="49" ry="8" fill="#020b12" opacity=".35"/>
+                <path d="M-4 41q18 7 36 0t36 0M2 49q15 6 30 0t30 0" fill="none" stroke="#7aa99a" stroke-width="1.3" stroke-linecap="round" opacity=".5"/>
+                <path d="M0 19h60l-11 13H13Z" fill="#8d6f4e" stroke="#66513c" stroke-width="1"/>
+                <path d="M14 18h34l-5 6H19Z" fill="#c5a574"/>
+                <path d="M29-27V19" stroke="#796447" stroke-width="2"/>
+                <path d="M26-23 7 11h19Z" fill="#fff9e8" stroke="#c9b88e" stroke-width="1"/>
+                <path d="M32-18 49 10H32Z" fill="#f5e8c9" stroke="#c9b88e" stroke-width="1"/>
+                <path d="M26-21 12 8h14Z" fill="#dbe8d8" opacity=".45"/>
+                <path d="M29-29v9l10 3-10 3" fill="#d88458" stroke="#b96944" stroke-width=".7"/>
+                <circle class="ship-lantern" cx="34" cy="8" r="2.3" fill="#ffd58a" filter="url(#lantern-glow)"/>
+              </g>
+              <g class="map-fauna" fill="none" stroke="#84a99d" stroke-width="1.4" stroke-linecap="round" opacity=".6">
+                <path d="M58 390q12-13 24 0-12 13-24 0ZM58 390l-8-7v14Z"/><circle cx="76" cy="387" r="1" fill="#84a99d" stroke="none"/>
+                <path d="M785 210q9-10 18 0-9 10-18 0ZM785 210l-6-5v10Z"/>
+                <path d="M240 95q7-8 14 0-7 8-14 0ZM240 95l-5-4v8Z"/>
+              </g>
+              <g class="mini-islets" opacity=".78">
+                <use href="#mini-palm-islet" transform="translate(155 208) scale(.82)" filter="url(#mini-shadow)"/>
+                <use href="#mini-ruin-islet" transform="translate(522 148) scale(.68)" filter="url(#mini-shadow)"/>
+                <use href="#mini-palm-islet" transform="translate(808 424) scale(.72)" filter="url(#mini-shadow)"/>
+              </g>
+              <g class="map-particles" fill="url(#plankton-glow)">
+                <circle cx="118" cy="258" r="5" style="--delay:-1s"/>
+                <circle cx="286" cy="176" r="4" style="--delay:-4s"/>
+                <circle cx="398" cy="238" r="6" style="--delay:-2s"/>
+                <circle cx="572" cy="198" r="4" style="--delay:-6s"/>
+                <circle cx="742" cy="352" r="5" style="--delay:-3s"/>
+                <circle cx="668" cy="510" r="4" style="--delay:-5s"/>
+                <circle cx="336" cy="516" r="5" style="--delay:-7s"/>
+                <circle cx="78" cy="472" r="4" style="--delay:-2s"/>
+              </g>
+              <g fill="#a6bdae" opacity=".55">
+                <path d="m52 115 8 3-8 3-3-3 3-3ZM795 430l8 3-8 3-3-3 3-3Z"/>
+                <path d="M75 490q12-18 24 0t24 0M752 365q12-18 24 0t24 0" fill="none" stroke="#a6bdae" stroke-width="2"/>
+              </g>
+              <g class="map-ticks" stroke="#83a894" stroke-width=".8" opacity=".32">
+                <path d="M60 12v8M120 12v8M180 12v8M240 12v8M300 12v8M360 12v8M420 12v8M480 12v8M540 12v8M600 12v8M660 12v8M720 12v8M780 12v8M840 12v8"/>
+                <path d="M60 570v8M120 570v8M180 570v8M240 570v8M300 570v8M360 570v8M420 570v8M480 570v8M540 570v8M600 570v8M660 570v8M720 570v8M780 570v8M840 570v8"/>
+                <path d="M12 60h8M12 120h8M12 180h8M12 240h8M12 300h8M12 360h8M12 420h8M12 480h8M12 540h8"/>
+                <path d="M880 60h8M880 120h8M880 180h8M880 240h8M880 300h8M880 360h8M880 420h8M880 480h8M880 540h8"/>
+              </g>
+              <rect x="12" y="12" width="876" height="566" rx="24" fill="none" stroke="#6f9a87" stroke-width="2" opacity=".32"/>
+              <rect x="18" y="18" width="864" height="554" rx="20" fill="none" stroke="#88a99b" stroke-width=".7" stroke-dasharray="2 8" opacity=".28"/>
+              <g fill="none" stroke="#7f9f90" stroke-width="1.2" opacity=".45">
+                <path d="M30 54V30h24M846 30h24v24M30 536v24h24M846 560h24v-24"/>
+                <path d="m38 38 8 8-8 8M862 38l-8 8 8 8M38 552l8-8 8 8M862 552l-8-8-8 8"/>
+              </g>
+              <rect width="900" height="590" filter="url(#paper-grain)" opacity=".32" pointer-events="none"/>
+            </svg>
+            <div class="map-coordinates">22°18′N &nbsp; 103°42′E</div>
+            <div class="map-compass"><span>N</span><svg class="icon"><use href="#icon-compass"/></svg></div>
+            <div id="map-nodes" class="map-nodes"></div>
+            <div class="map-caption"><svg class="icon"><use href="#icon-compass"/></svg><span>“Hành trình ngàn dặm bắt đầu từ một selector.”</span></div>
+          </div>
+
+          <div class="map-footer">
+            <div class="map-legend"><span><i class="legend-dot current"></i>Đang khám phá</span><span><i class="legend-dot complete"></i>Đã hoàn thành</span><span><i class="legend-dot locked"></i>Chưa mở</span></div>
+            <div class="map-progress"><div class="map-progress-copy"><strong id="overall-count">0 / 24</strong><span>thử thách đã chinh phục</span></div><i class="map-progress-track"><b id="map-progress-bar"></b></i></div>
+          </div>
+        </section>
+
+        <aside class="quest-panel" id="quest-panel" aria-live="polite"></aside>
+      </div>
+
+      <footer class="workspace-footer"><span><svg class="icon"><use href="#icon-leaf"/></svg>Học chậm lại, nhớ sâu hơn.</span><span>Selector Atlas · Phiên bản nhà thám hiểm</span></footer>
+    </main>
+  </div>
+
+  <dialog id="profile-dialog" class="modal profile-modal">
+    <form id="profile-form">
+      <div class="modal-heading"><div><span class="section-kicker">HỒ SƠ THÁM HIỂM</span><h2>Đặt tên cho hành trình</h2></div><button type="button" class="icon-button" data-close="profile-dialog" aria-label="Đóng"><svg class="icon"><use href="#icon-close"/></svg></button></div>
+      <p class="modal-intro">Một chút cá nhân hóa để mỗi lần trở lại bản đồ đều thấy quen thuộc.</p>
+      <label class="field-label" for="profile-name">Tên của bạn</label>
+      <input class="text-input" id="profile-name" maxlength="24" placeholder="Ví dụ: Minh Anh">
+      <span class="field-label">Biểu tượng hành trình</span>
+      <div class="avatar-options" id="avatar-options">
+        <button type="button" class="avatar-option selected" data-avatar="compass" aria-label="La bàn"><svg class="icon"><use href="#icon-compass"/></svg></button>
+        <button type="button" class="avatar-option" data-avatar="leaf" aria-label="Lá cây"><svg class="icon"><use href="#icon-leaf"/></svg></button>
+        <button type="button" class="avatar-option" data-avatar="mountain" aria-label="Núi non"><svg class="icon"><use href="#icon-mountain"/></svg></button>
+        <button type="button" class="avatar-option" data-avatar="gem" aria-label="Pha lê"><svg class="icon"><use href="#icon-gem"/></svg></button>
+      </div>
+      <label class="field-label" for="daily-goal-select">Mục tiêu mỗi ngày</label>
+      <select class="text-input" id="daily-goal-select"><option value="2">2 thử thách — Khởi động nhẹ</option><option value="4">4 thử thách — Nhịp độ cân bằng</option><option value="6">6 thử thách — Chinh phục dài</option></select>
+      <div class="modal-actions"><button type="button" class="button secondary" data-close="profile-dialog">Để sau</button><button type="submit" class="button primary">Lưu hành trình<svg class="icon"><use href="#icon-arrow"/></svg></button></div>
+    </form>
+  </dialog>
+
+  <dialog id="docs-dialog" class="modal docs-modal">
+    <div class="docs-layout">
+      <div class="docs-top"><div><span class="section-kicker">THƯ VIỆN THAM CHIẾU</span><h2>Cẩm nang Selector</h2></div><button class="icon-button" data-close="docs-dialog" aria-label="Đóng"><svg class="icon"><use href="#icon-close"/></svg></button></div>
+      <div class="docs-toolbar"><label class="docs-search-input"><svg class="icon"><use href="#icon-search"/></svg><input id="docs-search" type="search" placeholder="Tìm theo tên, cú pháp hoặc cách dùng..."></label><div class="docs-filters" id="docs-filters"></div></div>
+      <div class="docs-grid" id="docs-grid"></div>
+      <div class="docs-empty" id="docs-empty" hidden><svg class="icon"><use href="#icon-search"/></svg><strong>Chưa tìm thấy selector</strong><span>Thử từ khóa khác như “con”, “thuộc tính” hoặc “before”.</span></div>
+    </div>
+  </dialog>
+
+  <dialog id="journal-dialog" class="modal journal-modal">
+    <div class="modal-heading"><div><span class="section-kicker">NHẬT KÝ HÀNH TRÌNH</span><h2>Dấu chân của bạn</h2></div><button class="icon-button" data-close="journal-dialog" aria-label="Đóng"><svg class="icon"><use href="#icon-close"/></svg></button></div>
+    <div class="journal-stats" id="journal-stats"></div>
+    <div class="journal-regions" id="journal-regions"></div>
+  </dialog>
+
+  <dialog id="achievements-dialog" class="modal achievements-modal">
+    <div class="modal-heading"><div><span class="section-kicker">BỘ SƯU TẬP</span><h2>Huy hiệu thám hiểm</h2></div><button class="icon-button" data-close="achievements-dialog" aria-label="Đóng"><svg class="icon"><use href="#icon-close"/></svg></button></div>
+    <div class="achievements-grid" id="achievements-grid"></div>
+  </dialog>
+
+  <dialog id="howto-dialog" class="modal howto-modal">
+    <div class="modal-heading"><div><span class="section-kicker">BẢN ĐỒ CẦM TAY</span><h2>Ba bước để khám phá</h2></div><button class="icon-button" data-close="howto-dialog" aria-label="Đóng"><svg class="icon"><use href="#icon-close"/></svg></button></div>
+    <div class="howto-steps">
+      <div><span>01</span><svg class="icon"><use href="#icon-eye"/></svg><h3>Quan sát</h3><p>Khám phá khu vực hiển thị hoặc mở phần HTML để xem cấu trúc phần tử.</p></div>
+      <div><span>02</span><svg class="icon"><use href="#icon-target"/></svg><h3>Chọn selector</h3><p>Chọn một đáp án hoặc tự viết selector. Phần tử phù hợp sẽ được tô sáng ngay.</p></div>
+      <div><span>03</span><svg class="icon"><use href="#icon-flag"/></svg><h3>Mở vùng đất mới</h3><p>Hoàn thành 4 thử thách để mở chặng tiếp theo và nhận huy hiệu vùng đất.</p></div>
+    </div>
+    <div class="howto-note"><svg class="icon"><use href="#icon-bulb"/></svg><span>Không sợ chọn sai. Mỗi lần thử đều cho bạn thêm một gợi ý để hiểu selector sâu hơn.</span></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"><svg class="icon"><use href="#icon-check"/></svg><span></span></div>
+  <script src="app.js"></script>
+</body>
+</html>
